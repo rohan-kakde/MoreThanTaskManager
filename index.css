@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(180deg, #fffdf5 0%, #fef9c3 55%, #fffef7 100%);
+  color: #1f2937;
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh) translateX(0); opacity: 0.9; }
+  100% { transform: translateY(105vh) translateX(25px); opacity: 0.2; }
+}
+
+.snowflake {
+  position: fixed;
+  top: -10vh;
+  color: #eab308;
+  opacity: 0.35;
+  pointer-events: none;
+  animation: fall linear infinite;
+  z-index: 0;
+}
+
+.frost-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid #fde047;
+  box-shadow: 0 10px 30px rgba(202, 138, 4, 0.12);
+}
